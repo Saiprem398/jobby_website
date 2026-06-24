@@ -1,0 +1,76 @@
+.profile-card {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  padding: 20px;
+  min-height: 180px;
+  margin-bottom: 20px;
+}
+
+.profile-img {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 12px;
+}
+
+.profile-name {
+  color: #6366f1;
+  font-size: 20px;
+  font-family: 'Roboto';
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.profile-bio {
+  color: #475569;
+  font-size: 14px;
+  font-family: 'Roboto';
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .profile-card {
+    padding: 18px;
+    min-height: 160px;
+  }
+
+  .profile-img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .profile-name {
+    font-size: 18px;
+  }
+
+  .profile-bio {
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .profile-card {
+    padding: 16px;
+    min-height: auto;
+    margin-bottom: 16px;
+  }
+
+  .profile-img {
+    width: 45px;
+    height: 45px;
+    margin-bottom: 10px;
+  }
+
+  .profile-name {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .profile-bio {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+}

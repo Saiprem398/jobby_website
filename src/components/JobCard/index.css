@@ -1,0 +1,143 @@
+.job-link {
+  text-decoration: none;
+}
+
+.job-card {
+  background-color: #202020;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  list-style-type: none;
+  transition: transform 0.2s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-2px);
+}
+
+.company-container {
+  display: flex;
+  align-items: center;
+}
+
+.company-logo {
+  width: 55px;
+  height: 55px;
+  margin-right: 16px;
+}
+
+.job-title {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 0;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.star-icon {
+  color: #fbbf24;
+  margin-right: 5px;
+}
+
+.rating {
+  color: #ffffff;
+  margin: 0;
+}
+
+.location-package-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.location-employment-container {
+  display: flex;
+  align-items: center;
+}
+
+.icon-text-container {
+  display: flex;
+  align-items: center;
+  color: #f8fafc;
+  margin-right: 20px;
+}
+
+.icon-text-container p {
+  margin-left: 5px;
+}
+
+.package {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.description-heading {
+  color: #ffffff;
+  font-size: 18px;
+  margin-top: 16px;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+@media screen and (max-width: 768px) {
+  .job-card {
+    padding: 20px;
+  }
+
+  .company-logo {
+    width: 50px;
+    height: 50px;
+  }
+
+  .job-title {
+    font-size: 17px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .job-card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .company-logo {
+    width: 45px;
+    height: 45px;
+    margin-right: 12px;
+  }
+
+  .job-title {
+    font-size: 16px;
+  }
+
+  .location-package-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .location-employment-container {
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+
+  .icon-text-container {
+    margin-bottom: 8px;
+  }
+
+  .description-heading {
+    font-size: 16px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+}

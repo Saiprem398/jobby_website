@@ -1,0 +1,51 @@
+.filters-group-container {
+  color: #ffffff;
+}
+
+.filter-heading {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.filter-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.filter-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.filter-item label {
+  margin-left: 10px;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.horizontal-line {
+  border: 1px solid #64748b;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* Mobile View */
+
+@media screen and (max-width: 768px) {
+  .filter-heading {
+    font-size: 16px;
+  }
+
+  .filter-item label {
+    font-size: 13px;
+  }
+
+  .filter-item {
+    margin-bottom: 10px;
+  }
+}

@@ -1,0 +1,85 @@
+.home-container {
+  min-height: calc(100vh - 70px);
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+  background-position: center;
+  padding: 60px;
+}
+
+.home-content {
+  width: 50%;
+  margin-top: 50px;
+}
+.link-item {
+  text-decoration: none;
+}
+
+.home-heading {
+  color: #ffffff;
+  font-size: 60px;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.home-description {
+  color: #f8fafc;
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.find-jobs-btn {
+  background-color: #6366f1;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 25px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 767px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .logo {
+    width: 30px;
+  }
+
+  .logo-text {
+    font-size: 22px;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+
+  .logout-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .home-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+    padding: 20px;
+  }
+
+  .home-content {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .home-heading {
+    font-size: 36px;
+  }
+
+  .home-description {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .find-jobs-btn {
+    padding: 10px 20px;
+  }
+}

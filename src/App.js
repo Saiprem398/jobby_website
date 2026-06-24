@@ -1,25 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import {BrowserRouter, Switch, Route, Redirect} from 'react-router-dom'
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
+import LoginPage from './components/LoginPage'
+import HomePage from './components/HomePage'
+import JobsPage from './components/JobsPage'
+import JobItemDetails from './components/JobItemDetails'
+import NotFoundPage from './components/NotFoundPage'
+import ProtectedRoute from './components/ProtectedRoute'
 
-export default App;
+import './App.css'
+
+const App = () => (
+  <BrowserRouter>
+    <Switch>
+      <Route exact path="/login" component={LoginPage} />
+
+      <ProtectedRoute exact path="/" component={HomePage} />
+
+      <ProtectedRoute exact path="/jobs" component={JobsPage} />
+
+      <ProtectedRoute exact path="/jobs/:id" component={JobItemDetails} />
+
+      <Route exact path="/not-found" component={NotFoundPage} />
+
+      <Redirect to="/not-found" />
+    </Switch>
+  </BrowserRouter>
+)
+
+export default App
