@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/jobby_website/static/css/main.6f2cfae9.css",
-    "main.js": "/jobby_website/static/js/main.2c715b3a.js",
+    "main.js": "/jobby_website/static/js/main.cad21e0e.js",
     "static/js/453.bdf18eb7.chunk.js": "/jobby_website/static/js/453.bdf18eb7.chunk.js",
     "index.html": "/jobby_website/index.html",
     "main.6f2cfae9.css.map": "/jobby_website/static/css/main.6f2cfae9.css.map",
-    "main.2c715b3a.js.map": "/jobby_website/static/js/main.2c715b3a.js.map",
+    "main.cad21e0e.js.map": "/jobby_website/static/js/main.cad21e0e.js.map",
     "453.bdf18eb7.chunk.js.map": "/jobby_website/static/js/453.bdf18eb7.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.6f2cfae9.css",
-    "static/js/main.2c715b3a.js"
+    "static/js/main.cad21e0e.js"
   ]
 }
